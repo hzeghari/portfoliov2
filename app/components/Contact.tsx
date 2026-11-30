@@ -24,7 +24,7 @@ export default function Contact(): React.ReactElement {
         <div className='flex flex-wrap items-center gap-4 mt-10'>
           <a
             href={`mailto:${SOCIAL_INFOS.email}`}
-            className='inline-flex px-8 py-4 sm:px-6 sm:py-3 font-mono text-sm min-h-11 items-center justify-center border-2 border-current rounded hover:bg-current hover:bg-opacity-10 transition-all active:scale-95'
+            className='inline-flex px-8 py-4 sm:px-6 sm:py-3 font-mono text-sm min-h-11 items-center justify-center border-2 border-current rounded hover:bg-current/10 transition-all active:scale-95'
           >
             Say hello
           </a>

@@ -94,7 +94,7 @@ export default function Hero(): React.ReactElement {
         >
           <a
             href='#about'
-            className='inline-flex px-8 py-4 sm:px-6 sm:py-3 font-mono text-sm min-h-11 items-center justify-center border-2 border-current rounded hover:bg-current hover:bg-opacity-10 transition-all active:scale-95'
+            className='inline-flex px-8 py-4 sm:px-6 sm:py-3 font-mono text-sm min-h-11 items-center justify-center border-2 border-current rounded hover:bg-current/10 transition-all active:scale-95'
             aria-label="Learn more about me"
           >
             Learn More
